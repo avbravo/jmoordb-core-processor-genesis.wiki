@@ -4,6 +4,7 @@
 * Cuando se establece Unique.YES con la anotacion @Column
 
 ```java
+
 @Entity()
 @Column( unique=true)
 public class Persona{
@@ -15,6 +16,7 @@ private Long idpersona;
 private String name;
 
 ```
+
 
 * Genera valores del método save()
 
