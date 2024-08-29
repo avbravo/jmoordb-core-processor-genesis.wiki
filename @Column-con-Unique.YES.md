@@ -18,6 +18,19 @@ private String name;
 ```
 
 
+```java
+
+ if (findByPkInternal(icono.getIdicono(),mongodbDatabaseValue,  mongodbCollectionValue).isPresent()) { 
+                   MessagesUtil.warning("There is already a record with that id");
+                    exception = new JmoordbException("There is already a record with that id");
+                               }
+               	else{
+		  success= Boolean.TRUE;
+	     }
+
+```
+
+
 * Genera valores del método save()
 
 
