@@ -17,14 +17,23 @@ private String name;
 
 ```
 
+* En el metodo save(), update()
 
 ```java
-
+ 
  if (findByPkInternal(icono.getIdicono(),mongodbDatabaseValue,  mongodbCollectionValue).isPresent()) { 
                    MessagesUtil.warning("There is already a record with that id");
                     exception = new JmoordbException("There is already a record with that id");
                                }
                	else{
+// Genera un filtro por cada columna con los atributos UNIQUE.YES
+Y VERIFICA SI NO HAY DOCUMENTOS CON ESAS CONDICIONES
+
+                      Bson filter = Filter.eq(
+                                     
+                         );
+                      if(count
+                      
 		  success= Boolean.TRUE;
 	     }
 
