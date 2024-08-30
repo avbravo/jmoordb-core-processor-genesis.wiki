@@ -17,3 +17,9 @@ Grupo grupo;
 ```
 
 Genera los valores para los metodos save y update validando si existen.
+
+Revisar proyecto nerys
+
+* entity Ensayo
+* EnsayoFaces metodos save y update
+* En el repositorio debe validar internamente en save y update
